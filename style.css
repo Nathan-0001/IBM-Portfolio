@@ -13,7 +13,7 @@ body {
   padding-top: 2cm;
   padding-bottom: 2cm;
   height: 5mm;
- }
+}
 
 .topmenu {
   color: lightgray;
@@ -323,4 +323,7 @@ button:hover {
   border-radius: 6px;
   text-align: center;
   cursor: pointer;
+}
+.clear {
+  clear: both;
 }
